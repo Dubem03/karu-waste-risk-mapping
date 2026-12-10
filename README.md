@@ -23,4 +23,4 @@ See `project-brief.md` for the full project brief.
 
 ## Month 3: Geospatial Python Automation
 - Week 10: GeoPandas. Loaded, checked, joined, and mapped my karuasobagaji and karu_dumpsite layers in code, creating karu_aso_bagaji.gpkg and karu_dumpsite.gpkg (from karu_dumpsite.csv) along with My_map.png.
-- Week 11: CRS and spatial operations, Reprojected to EPSG: 32631 and measured facility reach.
+- Week 11: CRS and spatial operations,  Checked and reprojected karuasobagaji, karu_dumpsite, and my_roads to EPSG:32632, counted dumpsites per ward, ran multi-distance buffers (250 m–2,000 m) and reach analysis, validated geometries, and saved my_reach_map.png. Using straight-line (Euclidean) buffers around dumpsite points in EPSG:32632 simplifies real-world exposure and proximity because it ignores actual road networks, terrain or physical barriers, and the spatial footprint/boundary extent of each dumpsite rather than treating it as a single point; additionally, ward-level counts and centroids do not capture exact household or building-level distribution across Karu, Aso-Kodape, and Bagaji-Agada.
