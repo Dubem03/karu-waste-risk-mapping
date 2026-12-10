@@ -22,5 +22,5 @@ See `project-brief.md` for the full project brief.
 - Month 2 Reflection: This month, I finally understood how Python functions, data processing, and returning values work together to produce useful results. I am still improving my understanding of how to structure more complex scripts and interpret errors when debugging. My capstone project has shown me that the Month 1 data is not just a collection of records but a useful resource for identifying patterns, comparing information, and understanding waste-disposal conditions across wards in Karu LGA. Overall, Month 2 has improved my confidence in using Python to transform raw data into meaningful information.
 
 ## Month 3: Geospatial Python Automation
-- Week 10: GeoPandas. Loaded, checked, joined and mapped my [layer name] in code
+- Week 10: GeoPandas. Loaded, checked, joined, and mapped my karuasobagaji and karu_dumpsite layers in code, creating karu_aso_bagaji.gpkg and karu_dumpsite.gpkg (from karu_dumpsite.csv) along with My_map.png.
 - Week 11: CRS and spatial operations, Reprojected to EPSG: 32631 and measured facility reach.
