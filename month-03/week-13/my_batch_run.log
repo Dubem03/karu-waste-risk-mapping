@@ -1,0 +1,8 @@
+2026-12-11 19:58:23,822 INFO Converted aso_kodape.csv: 34 points
+2026-12-11 19:58:23,902 INFO Converted bagaji_agada.csv: 14 points
+2026-12-11 19:58:24,000 INFO Converted karu.csv: 38 points
+2026-12-11 19:58:24,049 INFO Finished 3 files in 1.9 seconds
+2026-12-11 20:01:20,160 INFO Skipping aso_kodape.csv, output already exists
+2026-12-11 20:01:20,161 INFO Skipping bagaji_agada.csv, output already exists
+2026-12-11 20:01:20,161 INFO Skipping karu.csv, output already exists
+2026-12-11 20:01:20,173 INFO Finished 3 files in 0.0 seconds

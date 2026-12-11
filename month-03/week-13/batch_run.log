@@ -1,0 +1,35 @@
+2026-12-11 18:30:26,758 INFO Converted akinyele.csv: 29 points
+2026-12-11 18:30:26,813 INFO Converted egbeda.csv: 15 points
+2026-12-11 18:30:26,869 INFO Converted ibadan_north.csv: 28 points
+2026-12-11 18:30:26,924 INFO Converted ibadan_north_east.csv: 21 points
+2026-12-11 18:30:26,982 INFO Converted ibadan_south_west.csv: 17 points
+2026-12-11 18:30:27,044 INFO Converted ido.csv: 10 points
+2026-12-11 18:30:27,051 INFO Finished 6 files in 1.2 seconds
+2026-12-11 18:32:31,303 INFO Skipping akinyele.csv, output already exists
+2026-12-11 18:32:31,303 INFO Skipping egbeda.csv, output already exists
+2026-12-11 18:32:31,356 INFO Skipping ibadan_north.csv, output already exists
+2026-12-11 18:32:31,356 INFO Skipping ibadan_north_east.csv, output already exists
+2026-12-11 18:32:31,357 INFO Skipping ibadan_south_west.csv, output already exists
+2026-12-11 18:32:31,357 INFO Skipping ido.csv, output already exists
+2026-12-11 18:32:31,374 INFO Finished 6 files in 0.1 seconds
+2026-12-11 18:33:25,849 INFO Skipping akinyele.csv, output already exists
+2026-12-11 18:33:25,850 INFO Skipping egbeda.csv, output already exists
+2026-12-11 18:33:25,850 INFO Skipping ibadan_north.csv, output already exists
+2026-12-11 18:33:25,851 INFO Skipping ibadan_north_east.csv, output already exists
+2026-12-11 18:33:25,851 INFO Skipping ibadan_south_west.csv, output already exists
+2026-12-11 18:33:25,852 INFO Skipping ido.csv, output already exists
+2026-12-11 18:33:25,860 INFO Finished 6 files in 0.0 seconds
+2026-12-11 18:34:08,484 INFO Skipping akinyele.csv, output already exists
+2026-12-11 18:34:08,485 INFO Skipping egbeda.csv, output already exists
+2026-12-11 18:34:08,485 INFO Skipping ibadan_north.csv, output already exists
+2026-12-11 18:34:08,486 INFO Skipping ibadan_north_east.csv, output already exists
+2026-12-11 18:34:08,486 INFO Skipping ibadan_south_west.csv, output already exists
+2026-12-11 18:34:08,487 INFO Skipping ido.csv, output already exists
+2026-12-11 18:34:08,495 INFO Finished 6 files in 0.0 seconds
+2026-12-11 18:51:08,999 INFO Skipping akinyele.csv, output already exists
+2026-12-11 18:51:09,000 INFO Skipping egbeda.csv, output already exists
+2026-12-11 18:51:09,000 INFO Skipping ibadan_north.csv, output already exists
+2026-12-11 18:51:09,001 INFO Skipping ibadan_north_east.csv, output already exists
+2026-12-11 18:51:09,001 INFO Skipping ibadan_south_west.csv, output already exists
+2026-12-11 18:51:09,002 INFO Skipping ido.csv, output already exists
+2026-12-11 18:51:09,010 INFO Finished 6 files in 0.0 seconds
