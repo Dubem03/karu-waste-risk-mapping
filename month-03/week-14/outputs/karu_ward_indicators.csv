@@ -1,0 +1,4 @@
+ward,lga,state,area_km2,dumpsites,settlements,exposed_settlements,nearest_km,pct_within_1km,mean_elev_m,mean_ndvi,population
+Aso-Kodope,Karu,Nasarawa,97.85,34,2255,1337,0.05,26.8,383.6,0.223,
+Bagaji-Agada,Karu,Nasarawa,35.12,14,2116,972,1.53,46.1,418.8,0.185,27357.0
+Karu,Karu,Nasarawa,94.74,38,2633,1122,2.59,28.3,396.0,0.218,149269.0

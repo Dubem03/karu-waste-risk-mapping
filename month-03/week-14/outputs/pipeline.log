@@ -1,7 +1,9 @@
-2026-12-11 22:50:28,592 INFO Loaded 12 wards, 41 facilities, 12 population rows
-2026-12-11 22:50:28,648 INFO Reprojected everything to EPSG:32631
-2026-12-11 22:50:29,354 INFO Analysis complete
-2026-12-11 22:50:29,364 INFO Check passed: all 41 facilities counted once
-2026-12-11 22:50:29,375 INFO Check passed: every percentage is between 0 and 100
-2026-12-11 22:50:30,941 INFO Wrote outputs to month-03\week-14\outputs
-2026-12-11 22:50:30,980 INFO Pipeline finished in 3.8 seconds
+2026-12-12 00:04:48,429 INFO Loaded 3 wards, 7019 settlements, 86 dumpsites, 3 population rows
+2026-12-12 00:04:48,635 INFO Reprojected everything to EPSG:32632
+2026-12-12 00:04:49,297 WARNING Population matched only 2 of 3 wards
+2026-12-12 00:04:49,299 INFO Analysis complete
+2026-12-12 00:04:49,299 INFO Check passed: all 86 dumpsites counted once
+2026-12-12 00:04:49,300 INFO Check passed: every percentage is between 0 and 100
+2026-12-12 00:04:49,301 INFO Check passed: exposed settlements never exceed total settlements
+2026-12-12 00:04:50,363 INFO Wrote outputs to month-03\week-14\outputs
+2026-12-12 00:04:50,366 INFO Pipeline finished in 2.2 seconds
